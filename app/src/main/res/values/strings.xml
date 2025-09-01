@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TaskFamily</string>
+    <string name="titre_taches_jour">Tâches du %1$s</string>
+    <string name="titre_taches_jour_defaut">Tâches du jour</string>
+    <string name="label_prenom">Prénom</string>
+    <string name="label_titre_tache">Titre de la tâche</string>
+    <string name="nom_tache">Nom de la tâche</string>
+    <string name="hint_prenom">Prénom</string>
+    <string name="ajouter_membre">Ajouter un membre</string>
+
+
+
+</resources>

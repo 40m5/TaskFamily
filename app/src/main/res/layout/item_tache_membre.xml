@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="center_vertical">
+
+    <!-- Titre de la tâche -->
+    <TextView
+        android:id="@+id/titreTacheView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="@string/nom_tache"
+        android:textSize="16sp" />
+
+    <!-- Pastilles statuts -->
+    <View
+        android:id="@+id/pastilleAFaire"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/pastille_a_faire" />
+
+    <View
+        android:id="@+id/pastilleEnCours"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/pastille_en_cours" />
+
+    <View
+        android:id="@+id/pastilleFait"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/pastille_fait" />
+
+</LinearLayout>

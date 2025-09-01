@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@android:color/white">
+
+    <!-- Titre de la page -->
+    <TextView
+        android:id="@+id/textTitrePartage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Partager le planning"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Zone qui affichera un résumé du planning -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/darker_gray"
+        android:padding="10dp"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/textPlanningResume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chargement du planning..."
+            android:textSize="16sp"
+            android:textColor="@android:color/white" />
+    </ScrollView>
+
+    <!-- Bouton pour déclencher le partage -->
+    <Button
+        android:id="@+id/buttonPartager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📤 Partager maintenant"
+        android:backgroundTint="@color/purple_200"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Bouton pour revenir à l'accueil -->
+    <Button
+        android:id="@+id/buttonRetourAccueil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🏠 Retour à l'accueil"
+        android:backgroundTint="@color/purple_200"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>
+

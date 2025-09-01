@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Membre assigné -->
+        <TextView
+            android:id="@+id/nomMembre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Membre"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Titre de la tâche -->
+        <TextView
+            android:id="@+id/titreTache"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Titre de la tâche"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Jour de la tâche -->
+        <TextView
+            android:id="@+id/jourTache"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jour"
+            android:textSize="12sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginBottom="8dp" />
+
+
+        <!-- Pastilles de statut -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <View
+                android:id="@+id/btnAFaire"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/pastille_a_faire"
+                android:layout_marginEnd="16dp" />
+
+            <View
+                android:id="@+id/btnEnCours"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/pastille_en_cours"
+                android:layout_marginEnd="16dp" />
+
+            <View
+                android:id="@+id/btnFait"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/pastille_fait" />
+        </LinearLayout>
+
+        <!-- Boutons Modifier / Supprimer -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:gravity="end">
+
+            <Button
+                android:id="@+id/btnModifierTache"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✏️ Modifier"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnSupprimerTache"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🗑 Supprimer"
+                android:backgroundTint="@android:color/holo_red_light" />
+
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+
+
+
+
+
