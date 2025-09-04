@@ -33,7 +33,7 @@
             android:layout_height="wrap_content"
             android:text="Chargement du planning..."
             android:textSize="16sp"
-            android:textColor="@android:color/white" />
+            android:textColor="@color/black" />
     </ScrollView>
 
     <!-- Bouton pour déclencher le partage -->
@@ -43,7 +43,7 @@
         android:layout_height="wrap_content"
         android:text="📤 Partager maintenant"
         android:backgroundTint="@color/purple_200"
-        android:textColor="@android:color/white"
+        android:textColor="@color/black"
         android:layout_marginBottom="10dp"/>
 
     <!-- Bouton pour revenir à l'accueil -->
@@ -53,7 +53,7 @@
         android:layout_height="wrap_content"
         android:text="🏠 Retour à l'accueil"
         android:backgroundTint="@color/purple_200"
-        android:textColor="@android:color/white" />
+        android:textColor="@color/black" />
 
 </LinearLayout>
 

@@ -1,6 +1,7 @@
 package com.example.taskfamily.ui
 
 import android.os.Bundle
+import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
 import androidx.viewpager2.widget.ViewPager2
 import com.example.taskfamily.R
@@ -10,6 +11,7 @@ import java.util.*
 class JourActivity : AppCompatActivity() {
 
     private lateinit var viewPager: ViewPager2
+    private lateinit var buttonRetourAccueil: Button
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -36,5 +38,12 @@ class JourActivity : AppCompatActivity() {
 
         // Afficher automatiquement le jour actuel
         viewPager.currentItem = indexJour
+
+        // Gestion du bouton retour à l'accueil
+        buttonRetourAccueil = findViewById(R.id.buttonRetourAccueil)
+        buttonRetourAccueil.setOnClickListener {
+            finish()
+        }
     }
 }
+

@@ -2,7 +2,7 @@ package com.example.taskfamily.ui
 
 import android.content.Intent
 import android.os.Bundle
-import android.widget.ImageButton
+import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
@@ -21,22 +21,19 @@ class MembreActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_membres)
+        setContentView(R.layout.activity_membre)
 
-        // Bouton retour vers le menu
-        findViewById<ImageButton>(R.id.buttonMenu).setOnClickListener {
+        // Bouton retour à l’accueil
+        findViewById<Button>(R.id.buttonRetourAccueil).setOnClickListener {
+            val intent = Intent(this, MainActivity::class.java)
+            intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
+            startActivity(intent)
             finish()
         }
 
         // Initialisation RecyclerView
-        recyclerView = findViewById(R.id.recyclerViewMembres)
+        recyclerView = findViewById(R.id.recyclerViewTachesMembre)
         recyclerView.layoutManager = LinearLayoutManager(this)
-
-        // Bouton + pour ajouter un membre
-        findViewById<FloatingActionButton>(R.id.fabAjouterMembre).setOnClickListener {
-            val intent = Intent(this, FormMembreActivity::class.java)
-            startActivity(intent)
-        }
 
         // Chargement initial
         chargerDonnees()
@@ -66,7 +63,7 @@ class MembreActivity : AppCompatActivity() {
             },
             onModifierMembre = { membre ->
                 val intent = Intent(this, FormMembreActivity::class.java)
-                intent.putExtra("MEMBRE_ID", membre.id) // ⚠️ clé corrigée
+                intent.putExtra("MEMBRE_ID", membre.id)
                 startActivity(intent)
             },
             onSupprimerMembre = { membre ->
@@ -77,5 +74,6 @@ class MembreActivity : AppCompatActivity() {
         )
     }
 }
+
 
 

@@ -5,18 +5,27 @@
     android:orientation="vertical"
     android:padding="16dp">
 
+    <!-- Bouton retour à l’accueil -->
+    <Button
+        android:id="@+id/buttonRetourAccueil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏠 Accueil"
+        android:layout_gravity="start"
+        android:backgroundTint="@color/purple_200"
+        android:textColor="@color/black"
+        android:layout_marginBottom="16dp"/>
+
     <!-- Nom du membre -->
     <TextView
         android:id="@+id/textViewMembreNom"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Nom du membre"
+        android:text="Tâches par membre"
         android:textSize="20sp"
         android:textStyle="bold"
         android:gravity="center"
         android:paddingBottom="8dp" />
-
-
 
     <!-- Liste des tâches du membre -->
     <androidx.recyclerview.widget.RecyclerView
@@ -24,3 +33,4 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"/>
 </LinearLayout>
+

@@ -19,6 +19,7 @@ class FormTachesActivity : AppCompatActivity() {
     private lateinit var buttonAjouter: Button
     private lateinit var buttonModifier: Button
     private lateinit var buttonSupprimer: Button
+    private lateinit var buttonRetourAccueil: Button
 
     private lateinit var membres: MutableList<Membre>
     private lateinit var taches: MutableList<Tache>
@@ -35,6 +36,7 @@ class FormTachesActivity : AppCompatActivity() {
         buttonAjouter = findViewById(R.id.buttonAjouter)
         buttonModifier = findViewById(R.id.buttonModifier)
         buttonSupprimer = findViewById(R.id.buttonSupprimer)
+        buttonRetourAccueil = findViewById(R.id.buttonRetourAccueil)
 
         // Charger données JSON
         membres = JsonStorage.loadMembres(this).toMutableList()
@@ -42,7 +44,8 @@ class FormTachesActivity : AppCompatActivity() {
 
         // Remplir le spinner des membres
         val noms = membres.map { it.prenom }
-        spinnerMembres.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, noms)
+        spinnerMembres.adapter =
+            ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, noms)
 
         // Remplir le spinner des jours
         val adapterJours = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, jours)
@@ -73,6 +76,11 @@ class FormTachesActivity : AppCompatActivity() {
         buttonAjouter.setOnClickListener { ajouterTache() }
         buttonModifier.setOnClickListener { modifierTache() }
         buttonSupprimer.setOnClickListener { supprimerTache() }
+
+
+        buttonRetourAccueil.setOnClickListener {
+            finish()
+        }
     }
 
     private fun ajouterTache() {

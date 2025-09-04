@@ -1,6 +1,7 @@
 package com.example.taskfamily.ui
 
 import android.graphics.Color
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.*
@@ -24,6 +25,7 @@ class FormMembreActivity : AppCompatActivity() {
         val buttonAjouter = findViewById<Button>(R.id.buttonAjouter)
         val buttonModifier = findViewById<Button>(R.id.buttonModifier)
         val buttonSupprimer = findViewById<Button>(R.id.buttonSupprimer)
+        val buttonRetourAccueil = findViewById<Button>(R.id.buttonRetourAccueil)
 
         // Charger les membres existants
         val membres = JsonStorage.loadMembres(this).toMutableList()
@@ -94,6 +96,15 @@ class FormMembreActivity : AppCompatActivity() {
                 JsonStorage.saveMembres(this, membres)
                 finish()
             }
+        }
+
+        buttonRetourAccueil.setOnClickListener {
+            // Crée un Intent vers MainActivity
+            val intent = Intent(this, MainActivity::class.java)
+            // Si MainActivity est déjà dans la pile, évite de la recréer
+            intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
+            startActivity(intent)
+            finish()
         }
     }
 }

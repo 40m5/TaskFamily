@@ -43,5 +43,15 @@
         android:backgroundTint="@android:color/holo_red_light"
         android:visibility="gone"
         android:layout_marginTop="8dp"/>
+
+    <!-- Bouton retour à l’accueil -->
+    <Button
+        android:id="@+id/buttonRetourAccueil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🏠 Retour à l'accueil"
+        android:backgroundTint="@color/purple_200"
+        android:textColor="@color/black"
+        android:layout_marginTop="16dp"/>
 </LinearLayout>
 
